@@ -13,7 +13,7 @@ app.use(
   cors({
     origin: [
       "http://localhost:3000",
-      "https://startling-pony-4bbb03.netlify.app/",
+      "https://startling-pony-4bbb03.netlify.app",
     ],
     credentials: true,
   }),
